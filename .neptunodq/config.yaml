@@ -1,0 +1,15 @@
+project_name: demo_project
+database: neptunodq_databricks.neptunodq
+variables:
+  test : value1
+  hello : world
+  odate : "{{ calendar.odate }}"
+calendar:
+  - "2026-01-01"
+  - "2026-12-25"
+
+jobs:
+  job_demo_2:
+    database: demo.test1
+    variables:
+      test : value2

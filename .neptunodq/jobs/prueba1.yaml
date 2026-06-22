@@ -1,0 +1,15 @@
+project_id: neptuno-analytics
+department: analytics
+mdc: neptuno-metadata
+neptuno_properties:
+  spark.neptuno.num.threads: "1"
+rules:
+  - control_type: SQL_FILE
+    rule_id: rule001
+    file: sql/query1.sql
+    table: neptunodq_databricks.default.clientes
+  - control_type: ADBNOTEBOOK
+    rule_id: rule002
+    notebook: repodemo/notebooks/prueba.py
+    table: neptunodq_databricks.default.clientes
+
